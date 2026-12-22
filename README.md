@@ -59,11 +59,16 @@ npx skills add j-hyunn/halfbaked --skill halfbaked-oven
 
 ## Update
 
+See whether a new version is out, then install it:
+
 ```
+npx skills check
 npx skills update
 ```
 
-This updates all your installed skills, not only halfbaked. See the [changelog](CHANGELOG.md) for what changed. Plans you have already written are not touched.
+Both cover all your installed skills, not only halfbaked. To hear about new versions from GitHub, open **Watch → Custom** on this repository and choose **Releases**.
+
+See the [changelog](CHANGELOG.md) for what changed. Plans you have already written are not touched.
 
 ## Use
 
