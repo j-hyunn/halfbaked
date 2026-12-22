@@ -77,7 +77,7 @@ Talking to the user, settling decisions and merging results stay with you, one s
 
 **If it cannot**, take the role yourself: read the instruction file, do only that job, produce its output, then go back to being Baker.
 - Cutter: finish one option before you start the next, and do not compare until all are done.
-- Toothpick: read the documents again from the files, and judge only what is written there. Tell the user that you reviewed your own work, and that a new session gives a more independent review.
+- Toothpick: do not start with a review of your own. Follow "Getting an independent review" below.
 
 | When | Agent | Give them |
 |---|---|---|
@@ -95,9 +95,31 @@ Two jobs are independent when neither needs the other's result and no open quest
 - **Oven**: one for each independent feature, once its requirement, the policies and the shared terms are settled. If one feature builds on another, write the one it depends on first.
 - **Toothpick**: one, after everything is merged. Contradictions between documents show only when they are read together.
 
-Run at most 4 at once, and start the rest as those finish. Do not split a job that you can finish yourself in a few lines, because every subagent has to read its background again.
+Run at most 4 at once, and start the rest as those finish. Do not split a job that you can finish yourself in a few lines, because every subagent has to read its background again. This does not apply to Toothpick.
 
 If one fails or returns nothing useful, keep the others' results and run only that one again, once. When all are back, check that they use the same terms, limits and rules before you save anything. If two results disagree, do not pick one quietly: follow the decision log, or ask the user.
+
+### Getting an independent review
+
+You know what you meant, so you read it into the documents even where it is not written. The review has to come from someone who has only the documents. Use the first of these that is possible.
+
+1. **A separate Toothpick.** If your tool can start subagents, always start one for the review, however short the plan is. Start it with an empty context, not a copy of this conversation.
+2. **A new conversation.** Otherwise, save the documents, then give the user a request to paste into a new conversation. Use the form below, in the user's language, with full paths filled in. Say in one sentence why: a reviewer who has not seen this conversation finds more. When the user comes back, read `review.md` in the plan folder, or the result they paste, and continue with its findings.
+3. **A review here.** Only if the user does not want a new conversation, read `toothpick.md` and follow its section "Reviewing your own work". Tell the user that this was not an independent review.
+
+```
+Review the plan in <full path of the plan folder> as Toothpick.
+Use the halfbaked-toothpick skill. If it is not installed, read and follow
+<full path of toothpick.md>.
+Stage: <direction, structure or detail>
+Judge only what the files say. Save the result as review.md in the plan folder
+and do not change any other file. If you cannot save files, show the result here.
+```
+
+- Do not add your intent, your worries or a summary of the conversation to the request.
+- If the new conversation cannot open the user's files, tell the user which documents to attach, and include the text of `toothpick.md`.
+- Do not confirm the stage while you wait, unless the user decides to go on without the review.
+- Before using `review.md`, check that its stage is the current one and that the documents have not changed since. If they have, say so.
 
 ### Rules for every call
 

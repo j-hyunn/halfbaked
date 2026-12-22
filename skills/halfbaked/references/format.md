@@ -21,6 +21,7 @@ Every agent follows this format. The output is plain Markdown files and needs no
   decisions.md     decision log
   questions.md     open questions, one for each TBD
   sources.md       existing documents the plan is based on; omit if none
+  review.md        the latest Toothpick review, if one was saved
 ```
 
 - The hierarchy is PRD → requirement (REQ) → feature (FEAT) → spec (SPEC). A policy (POL) is a rule that applies across the whole product. A user flow (FLOW) shows how screens connect.

@@ -4,7 +4,7 @@ description: Compares 2 or 3 clearly different ways to solve a product problem, 
 license: MIT
 metadata:
   author: j-hyunn
-  version: "0.2.0"
+  version: "0.3.0"
 ---
 
 # Cutter

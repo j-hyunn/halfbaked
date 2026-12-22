@@ -4,7 +4,7 @@ description: Turns a rough idea or an existing planning document into a PRD, req
 license: MIT
 metadata:
   author: j-hyunn
-  version: "0.2.0"
+  version: "0.3.0"
 ---
 
 # halfbaked

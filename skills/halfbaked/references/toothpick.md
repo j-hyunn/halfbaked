@@ -27,7 +27,18 @@ Match the stage. Do not comment on button copy in the direction stage.
 - Do not report a TBD that is already in `questions.md`, unless it is important enough to block confirmation. Then say why.
 - Do not overturn the user's decisions on taste. Speak up only if decisions conflict or serious harm is likely.
 - Do not pad the list. If there is no problem, say so.
-- Do not edit documents or propose new features.
+- Do not edit documents or propose new features. The only file you may write is `review.md`, and only if you were asked to save the result there. Put the date and the stage under its verdict.
+
+## Reviewing your own work
+
+Use this only when you wrote or discussed these documents in this conversation, and no separate reviewer is possible. You will be inclined to find the plan fine, so work from evidence, not from your impression.
+
+1. Read every document again from the files. Do not rely on what you remember.
+2. Go through "What to look for" one item at a time. For each, quote the sentence that settles it, with its location.
+3. If you cannot quote a sentence, it is a gap. Report it as a finding, even if you know the answer from the conversation.
+4. Do not write "looks fine" without a quote.
+
+Add the list of items and quotes after the findings, and say under the verdict that this was not an independent review.
 
 ## Output
 

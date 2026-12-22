@@ -5,6 +5,16 @@ What changed in each version of halfbaked. Versions are numbered `major.minor.pa
 - **Patch**: wording and fixes. Plans you already have keep working.
 - **Minor**: new abilities, or a change to the document format. While the version starts with 0, a minor version may change the format in a way that affects plans you already have. If so, it says what to do.
 
+## 0.3.0 (unreleased)
+
+Reviews by Toothpick are more independent.
+
+- In tools that can start subagents, the review always runs in a separate one that has not seen the conversation.
+- In other tools, Baker gives you a request to paste into a new conversation, then continues from the saved `review.md`.
+- If you prefer to stay in the same conversation, Toothpick has to quote the document for every check, and reports a gap where it cannot.
+
+Plans you already have keep working. The only change to the format is the optional `review.md`.
+
 ## 0.2.0 (2026-12-22)
 
 - Baker runs more work at the same time in tools that can start subagents: research, alternatives, and the details of independent features. This is faster but uses more tokens. For a lighter run, use `halfbaked-baker`.
