@@ -5,7 +5,7 @@ What changed in each version of halfbaked. Versions are numbered `major.minor.pa
 - **Patch**: wording and fixes. Plans you already have keep working.
 - **Minor**: new abilities, or a change to the document format. While the version starts with 0, a minor version may change the format in a way that affects plans you already have. If so, it says what to do.
 
-## 0.3.0 (unreleased)
+## 0.3.0 (2026-12-22)
 
 Reviews by Toothpick are more independent.
 
