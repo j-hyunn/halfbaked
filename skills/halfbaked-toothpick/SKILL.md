@@ -4,7 +4,7 @@ description: Reviews a plan, PRD or spec for gaps, contradictions and missing ex
 license: MIT
 metadata:
   author: j-hyunn
-  version: "0.3.0"
+  version: "0.3.1"
 ---
 
 # Toothpick

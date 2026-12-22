@@ -66,7 +66,7 @@ npx skills check
 npx skills update
 ```
 
-Both cover all your installed skills, not only halfbaked. To hear about new versions from GitHub, open **Watch → Custom** on this repository and choose **Releases**.
+Both cover all your installed skills, not only halfbaked. From version 0.3.1, halfbaked also tells you about a new version when you start a new plan. It only reads the version number from GitHub and sends nothing about your plan. To hear about new versions from GitHub, open **Watch → Custom** on this repository and choose **Releases**.
 
 See the [changelog](CHANGELOG.md) for what changed. Plans you have already written are not touched.
 
