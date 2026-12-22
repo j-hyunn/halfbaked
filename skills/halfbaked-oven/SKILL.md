@@ -4,7 +4,7 @@ description: Writes the detailed features, specs and user flows for one confirme
 license: MIT
 metadata:
   author: j-hyunn
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Oven

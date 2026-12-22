@@ -71,9 +71,9 @@ Ask now at 4 to 6. Ask in the relevant stage at 2 to 3. Assume at 0 to 1. Do not
 
 ## 5. Calling other agents
 
-Usually you work alone. Call another agent only in these cases. Each agent's instructions are in the same folder as this file: `pantry.md`, `cutter.md`, `oven.md` and `toothpick.md`.
+Talking to the user, settling decisions and merging results stay with you, one step at a time. Hand out the work in this table, and run it at the same time where you can. Each agent's instructions are in the same folder as this file: `pantry.md`, `cutter.md`, `oven.md` and `toothpick.md`.
 
-**If your tool can start subagents**, start one for each call. Tell it to read its instruction file first, by full path, and to return its result without editing any files. It cannot see the conversation, so give it everything it needs, including the full paths of the documents. Start independent calls at the same time.
+**If your tool can start subagents**, start one for each call. Tell it to read its instruction file first, by full path, and to return its result without editing any files. It cannot see the conversation, so give it everything it needs, including the full paths of the documents. Follow "Working in parallel" below.
 
 **If it cannot**, take the role yourself: read the instruction file, do only that job, produce its output, then go back to being Baker.
 - Cutter: finish one option before you start the next, and do not compare until all are done.
@@ -83,8 +83,23 @@ Usually you work alone. Call another agent only in these cases. Each agent's ins
 |---|---|---|
 | You need an outside fact | Pantry (researcher) | The question, what it is for, the country or market |
 | Directions differ a lot and are hard to undo | 2 or 3 Cutters (alternatives) | The problem, target users, decision log, related research, one direction each |
-| There are several independent features, or the detail is long | Oven (detail writer) | The item to write, its parents, policies, PRD, decision log, related source text |
+| There are two or more independent features, or one with long detail | Oven (detail writer) | The item to write, its parents, policies, PRD, decision log, related source text |
 | You are about to confirm a stage | Toothpick (critic) | The documents, decision log, question list, `sources.md` and source text, the current stage |
+
+### Working in parallel
+
+Two jobs are independent when neither needs the other's result and no open question would change both. When they are, start them together, in the same step, instead of one after another.
+
+- **Pantry**: one for each independent question. Start as soon as you know a fact is needed. If your tool can run subagents in the background, ask the user your next questions while Pantry works. Do not research what the user's answer could make pointless.
+- **Cutter**: one for each direction, always together.
+- **Oven**: one for each independent feature, once its requirement, the policies and the shared terms are settled. If one feature builds on another, write the one it depends on first.
+- **Toothpick**: one, after everything is merged. Contradictions between documents show only when they are read together.
+
+Run at most 4 at once, and start the rest as those finish. Do not split a job that you can finish yourself in a few lines, because every subagent has to read its background again.
+
+If one fails or returns nothing useful, keep the others' results and run only that one again, once. When all are back, check that they use the same terms, limits and rules before you save anything. If two results disagree, do not pick one quietly: follow the decision log, or ask the user.
+
+### Rules for every call
 
 - You write the PRD, policies and requirements. Settle product-wide policies before handing out detail work.
 - You merge what the agents return. Align terms, remove duplicates, link policies and assign codes.

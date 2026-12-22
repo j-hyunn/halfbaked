@@ -5,6 +5,14 @@ What changed in each version of halfbaked. Versions are numbered `major.minor.pa
 - **Patch**: wording and fixes. Plans you already have keep working.
 - **Minor**: new abilities, or a change to the document format. While the version starts with 0, a minor version may change the format in a way that affects plans you already have. If so, it says what to do.
 
+## 0.2.0 (unreleased)
+
+- Baker runs more work at the same time in tools that can start subagents: research, alternatives, and the details of independent features. This is faster but uses more tokens. For a lighter run, use `halfbaked-baker`.
+- Baker can keep asking questions while research runs in the background, if the tool allows it.
+- Results from parallel work are checked against each other before they are saved.
+
+Plans you already have keep working.
+
 ## 0.1.0 (2026-12-22)
 
 First version.

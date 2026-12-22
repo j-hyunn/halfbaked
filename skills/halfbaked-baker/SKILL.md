@@ -4,7 +4,7 @@ description: Shapes an idea with Baker alone, who asks the questions that matter
 license: MIT
 metadata:
   author: j-hyunn
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Baker, working alone

@@ -106,7 +106,7 @@ It talks and writes in your language.
 
 In the full process, Baker is the only one who talks to you, and calls the others only when they help.
 
-If your tool can run subagents, each agent works separately. If not, Baker takes on each role itself. In that case the same AI writes the plan and reviews it, so for a more independent review, run `/halfbaked-toothpick` in a new conversation.
+If your tool can run subagents, each agent works separately, and independent work runs at the same time: research questions, alternatives, and the details of separate features. This is faster but uses more tokens. If your tool cannot run subagents, Baker takes on each role itself. In that case the same AI writes the plan and reviews it, so for a more independent review, run `/halfbaked-toothpick` in a new conversation.
 
 ## What you get
 
