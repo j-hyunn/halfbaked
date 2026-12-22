@@ -44,6 +44,13 @@ halfbaked is a set of [Agent Skills](https://agentskills.io) for AI coding tools
 npx skills add j-hyunn/halfbaked
 ```
 
+The installer may list many tools you do not use. That is fine: most of them share one folder, `.agents/skills`. To choose the tools yourself, name them with `-a`:
+
+```
+npx skills add j-hyunn/halfbaked -a claude-code
+npx skills add j-hyunn/halfbaked -a claude-code codex
+```
+
 To install only one agent:
 
 ```
