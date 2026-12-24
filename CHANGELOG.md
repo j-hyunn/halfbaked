@@ -5,6 +5,16 @@ What changed in each version of halfbaked. Versions are numbered `major.minor.pa
 - **Patch**: wording and fixes. Plans you already have keep working.
 - **Minor**: new abilities, or a change to the document format. While the version starts with 0, a minor version may change the format in a way that affects plans you already have. If so, it says what to do.
 
+## 0.4.0 (2026-12-24)
+
+halfbaked is set up to use fewer tokens.
+
+- Oven saves its documents itself and returns only its questions and a report, so documents are no longer written twice.
+- After a long stage, Baker suggests continuing in a new conversation, and gives you a request to paste.
+- Baker reads the instructions for existing documents, calling agents and reviews only when they are needed.
+
+Plans you already have keep working. Codes may now have gaps, because each Oven gets its own range.
+
 ## 0.3.1 (2026-12-22)
 
 - When you start a new plan, `halfbaked` and `halfbaked-baker` check GitHub for a newer version and tell you in one line if there is one. They send nothing about you or your plan, and never update by themselves.

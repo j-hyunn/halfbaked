@@ -92,7 +92,7 @@ You can also start from a document you already have:
 
 Your original is never edited. halfbaked maps it into a new plan, shows you what it understood, and asks only about gaps and contradictions.
 
-To pick up a plan later, run `/halfbaked` again and name the plan. It reads the decisions and open questions, and continues from there.
+To pick up a plan later, run `/halfbaked` again and name the plan. It reads the decisions and open questions, and continues from there. After a long stage, Baker suggests doing this in a new conversation, because a shorter conversation uses fewer tokens.
 
 It talks and writes in your language.
 

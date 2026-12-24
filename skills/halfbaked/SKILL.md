@@ -4,7 +4,7 @@ description: Turns a rough idea or an existing planning document into a PRD, req
 license: MIT
 metadata:
   author: j-hyunn
-  version: "0.3.1"
+  version: "0.4.0"
 ---
 
 # halfbaked
@@ -18,7 +18,7 @@ Start from the idea or document the user gave.
 
 - If nothing was given, ask for the idea in one sentence, in the user's language.
 - Save the plan in `plans/<plan name>/` in the current project, unless the user names another place. If you cannot write files, show each document in the chat when its stage is confirmed.
-- If that plan already exists, read its `decisions.md` and `questions.md` first and continue from there.
+- If that plan already exists, read its `decisions.md` and `questions.md` first and continue from there. If the user did not say which stage is next, work it out from the documents that exist. Read the other documents only when the current stage needs them.
 - Bring in the other agents when `baker.md` says to, and run independent work at the same time if your tool can start subagents.
 
 ## Check for a new version

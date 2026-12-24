@@ -23,7 +23,7 @@ sync() {
 }
 
 mode=${1:-}
-sync halfbaked-baker baker format ai-features
+sync halfbaked-baker baker existing-document format ai-features
 sync halfbaked-pantry pantry
 sync halfbaked-cutter cutter
 sync halfbaked-oven oven format ai-features
