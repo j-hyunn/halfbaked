@@ -4,7 +4,7 @@ description: Researches an outside fact for a plan, such as competitors, laws, p
 license: MIT
 metadata:
   author: j-hyunn
-  version: "0.3.1"
+  version: "0.4.0"
 ---
 
 # Pantry

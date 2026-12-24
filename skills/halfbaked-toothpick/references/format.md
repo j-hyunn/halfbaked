@@ -26,7 +26,7 @@ Every agent follows this format. The output is plain Markdown files and needs no
 
 - The hierarchy is PRD → requirement (REQ) → feature (FEAT) → spec (SPEC). A policy (POL) is a rule that applies across the whole product. A user flow (FLOW) shows how screens connect.
 - Codes are numbered from 001 per type. Never reuse a deleted code.
-- Only Baker assigns codes. Oven uses temporary names such as `new_spec_1`.
+- Only Baker assigns codes. Oven uses the codes Baker reserved for it, or temporary names such as `new_spec_1` if it has none. Gaps in the numbers are fine.
 
 ## 3. Front matter
 
