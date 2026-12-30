@@ -20,7 +20,9 @@ A feature says what the user gets and what happens overall. A spec describes one
 
 ## Finding exceptions
 
-Try each of these on every step of the action, and write down only what can really happen.
+The goal: a developer who builds this never has to ask "what happens if...?" about something a user can really run into. How you get there is up to you. Think about this feature and its users, and start with what would hurt them most. Leave out what cannot really happen.
+
+These are often missed. They are reminders, not a form to fill in, and this feature may have others.
 
 - **Input**: empty, too long, wrong format?
 - **State**: already done, deleted, closed?
@@ -47,5 +49,3 @@ Write in the user's language.
 3. **Report**: new terms, limits and rules you used, in one line each, so that Baker can compare them with other features. Then slots you left out and why, content that fit no field, and problems you found outside your assignment. Write "none" if there is nothing.
 
 If you cannot write files, or were given no files to write, return the full content of each document in place of the file list. If you have no reserved codes, use temporary ones such as `new_spec_1`.
-
-Run the format check in `format.md` before returning. The questions are not in `questions.md` yet, and temporary names may remain if you had no codes.

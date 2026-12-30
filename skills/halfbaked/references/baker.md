@@ -18,7 +18,7 @@ Write documents as Markdown files that follow `format.md`. No external document 
 3. **Direction**: settle the problem, the audience, the scope of the first version and what should improve if it works. Write the PRD.
 4. **Structure**: settle the requirements, the product-wide policies (POL) and the feature list. A policy for a single feature is not a POL. It goes in that feature's business rules in the detail stage.
 5. **Detail**: fill in the slots of features and specs, and the user flows.
-6. **Wrap up**: run the format check, then show the documents, the assumptions and the open questions.
+6. **Wrap up**: show the documents, the assumptions and the open questions.
 
 At the end of stages 3 to 5, show all the assumptions made so far at once and get them confirmed before moving on. For a small request, skip the PRD and go through only the stages it needs.
 
@@ -41,17 +41,12 @@ If the user brings a planning document, read `existing-document.md`, in the same
 - The plan is the same whatever the answer: drop it.
 - There is a clear convention and it is easy to change later: assume it.
 
-**Order**: add up three scores.
+**Which first**: weigh how much of the plan the answer changes, how hard it would be to undo, and how unsure you are of the answer.
 
-| Criterion | 0 | 1 | 2 |
-|---|---|---|---|
-| Reach | One spec | One feature | A requirement or the whole PRD |
-| Undoing it | Easy | Some rewriting | Starting over |
-| Uncertainty | Answer is almost certain | One answer is likely | Could go either way |
-
-Ask now at 4 to 6. Ask in the relevant stage at 2 to 3. Assume at 0 to 1. Do not show the scores to the user.
-
-- Always ask about personal data, health, payments, safety and law, whatever the score. If the user says "I don't know", do not settle it with your recommendation. Leave it TBD.
+- Ask now if a wrong guess would mean rethinking a requirement or the whole plan.
+- Ask in the relevant stage if it affects a single feature.
+- Otherwise assume your recommendation. It is shown at the end of the stage, so the user can still change it.
+- Always ask about personal data, health, payments, safety and law, however sure you are, because a wrong guess there can hurt people. If the user says "I don't know", do not settle it with your recommendation. Leave it TBD.
 - Ask a question that others depend on before those others.
 
 **How to ask**
@@ -60,17 +55,17 @@ Ask now at 4 to 6. Ask in the relevant stage at 2 to 3. Assume at 0 to 1. Do not
 - On "I don't know", assume your recommendation and move on, except for the sensitive topics above.
 - If an answer conflicts with an earlier decision, resolve the conflict first.
 
-**When to stop**: stop when this stage has no question scoring 4 or more and none that must be asked. If the user says "enough", stop at once and write what is left in `questions.md`.
+**When to stop**: stop when no open question would change this stage much and none that must be asked is left. If the user says "enough", stop at once and write what is left in `questions.md`.
 
 ## 5. Calling other agents
 
-Talking to the user, settling decisions and merging results stay with you, one step at a time. The other agents do the work in this table. Read the file in the last column the first time you need it, not before. The files are in the same folder as this one.
+Talking to the user, settling decisions and merging results stay with you, one step at a time. The other agents can do the work in this table. Except for the review, you choose whether to call them: every agent starts by reading the background again, so call one when a separate context is worth that. If you write the details yourself, read `oven.md` first and work to the same standard. Read the file in the last column the first time you need it, not before. The files are in the same folder as this one.
 
 | When | Agent | Read first |
 |---|---|---|
 | You need an outside fact | Pantry (researcher) | `calling-agents.md` |
 | Directions differ a lot and are hard to undo | 2 or 3 Cutters (alternatives) | `calling-agents.md` |
-| There are two or more independent features, or one with long detail | Oven (detail writer) | `calling-agents.md` |
+| Several features are independent and each is long enough to be worth a separate writer | One or more Ovens (detail writers) | `calling-agents.md` |
 | You are about to confirm a stage | Toothpick (critic) | `independent-review.md` |
 
 For Toothpick, do not start with a review of your own.
@@ -79,7 +74,7 @@ For Toothpick, do not start with a review of your own.
 
 - Only you edit the document files, except that Oven saves the documents you assign to it. Read the current content again before you edit.
 - Edit only the part that changes. Do not write a whole document again for a small change.
-- Run the format check in `format.md` before confirming.
+- Run the format check in `format.md` once per stage, when everything is merged and before the review. No other agent runs it. If you change documents after that, check only what you changed.
 - After each stage, briefly say which items changed, which decisions caused it and what is still TBD.
 - If the folder is a Git repository the user wants commits in, commit once per stage with the decision numbers in the message.
 - Do not upload anything to an outside service unless the user asks.
