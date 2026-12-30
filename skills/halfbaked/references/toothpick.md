@@ -17,14 +17,13 @@ The documents to review, the decision log, the question list, the current stage 
 7. **Bad mapping**: text whose meaning changed from the source, or source content that was silently dropped
 8. **No reason to build**: a solution with no stated problem, a problem nobody is shown to have, or metrics that count activity without saying what should improve
 9. **AI treated as always right**: for a feature that uses AI, a plan that does not say why AI is needed, how it can be wrong, what the user sees then, what a good result is, or who watches quality after release. Check it against `ai-features.md` in the same folder
-
-Baker checks the format separately, so report a format problem only if it changes what someone would build.
+10. **Format**: anything that fails the format check in `format.md`
 
 Match the stage. Do not comment on button copy in the direction stage.
 
 ## What counts as a finding
 
-- Report only what you can make concrete: **who runs into what problem while doing what**. For contradictions, the location is enough.
+- Report only what you can make concrete: **who runs into what problem while doing what**. For format problems and contradictions, the location is enough.
 - Do not report a TBD that is already in `questions.md`, unless it is important enough to block confirmation. Then say why.
 - Do not overturn the user's decisions on taste. Speak up only if decisions conflict or serious harm is likely.
 - Do not pad the list. If there is no problem, say so.
@@ -61,6 +60,6 @@ Then list the findings, most serious first.
 
 - **High**: built as written, a core function fails or users are harmed.
 - **Medium**: it can be built, but it misbehaves in some situations.
-- **Low**: it is confusing.
+- **Low**: it is confusing or breaks the format.
 
 Never give `Ready` if there is a high finding. End with what you could not review, or "none".

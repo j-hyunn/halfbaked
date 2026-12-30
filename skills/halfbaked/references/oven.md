@@ -10,7 +10,7 @@ The item to write and its parents, the PRD, related policies, the decision log, 
 
 1. Use only the fields in `format.md`. Put anything that fits no field in your report.
 2. State as fact only what the decision log or the documents you received support. Add the origin to anything taken from an existing document. If that document disagrees with the decision log, follow the decision log and report it.
-3. Write `TBD: ...` for any number, copy, permission or deadline without a basis, and write one question for each. A rule you add yourself to make the feature work, such as who may undo something, is not decided either. Report it, or if you are Baker, show it with the stage's assumptions, so the user can confirm it.
+3. Write `TBD: ...` for any number, copy, permission or deadline without a basis, and write one question for each.
 4. Put policies specific to your feature or spec in its Business rules slot. Link POL content instead of repeating it. If you see a rule that should apply to the whole product, report it as a possible POL.
 5. Do not edit items outside your assignment. Report what needs fixing.
 6. Call things by the same names the documents use.
@@ -20,9 +20,7 @@ A feature says what the user gets and what happens overall. A spec describes one
 
 ## Finding exceptions
 
-The goal: a developer who builds this never has to ask "what happens if...?" about something a user can really run into. How you get there is up to you. Think about this feature and its users, and start with what would hurt them most. Leave out what cannot really happen.
-
-These are often missed. They are reminders, not a form to fill in, and this feature may have others.
+Try each of these on every step of the action, and write down only what can really happen.
 
 - **Input**: empty, too long, wrong format?
 - **State**: already done, deleted, closed?
@@ -31,8 +29,8 @@ These are often missed. They are reminders, not a form to fill in, and this feat
 - **Connection**: network drops, or an outside service fails?
 - **Interruption**: the user leaves midway and comes back?
 - **Limits**: zero, one, the maximum, exactly at the deadline?
-
-Before you finish, go over the list once for each feature, to catch what you missed.
+- **Stuck**: who can end each state, and what if that person never does?
+- **Wrong record**: if someone records something false or by mistake, who can correct it, until when, and does the other person find out?
 
 If the feature uses AI to generate, predict, classify or recommend, also read `ai-features.md` in the same folder. Cover its failure cases in Exceptions, and describe a good and an unacceptable result in the feature's Success criteria.
 
@@ -51,3 +49,5 @@ Write in the user's language.
 3. **Report**: new terms, limits and rules you used, in one line each, so that Baker can compare them with other features. Then slots you left out and why, content that fit no field, and problems you found outside your assignment. Write "none" if there is nothing.
 
 If you cannot write files, or were given no files to write, return the full content of each document in place of the file list. If you have no reserved codes, use temporary ones such as `new_spec_1`.
+
+Run the format check in `format.md` before returning. The questions are not in `questions.md` yet, and temporary names may remain if you had no codes.

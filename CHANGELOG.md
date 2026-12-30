@@ -5,15 +5,9 @@ What changed in each version of halfbaked. Versions are numbered `major.minor.pa
 - **Patch**: wording and fixes. Plans you already have keep working.
 - **Minor**: new abilities, or a change to the document format. While the version starts with 0, a minor version may change the format in a way that affects plans you already have. If so, it says what to do.
 
-## 0.5.0 (2026-12-30)
+## 0.4.1 (2026-12-30)
 
-halfbaked leaves more of the method to the model, and keeps the rules about who decides and what counts as evidence.
-
-- Baker judges which questions matter instead of adding up scores. Sensitive topics are still always asked.
-- Baker chooses whether to write the details itself or hand them to Oven.
-- Oven and Pantry get a goal and quality standards instead of fixed steps.
-- The format check runs once per stage, by Baker, instead of in several agents.
-- The README explains what to try first when results feel shallow.
+- Oven also checks for things that get stuck because nobody ends them, and for wrong records that nobody can correct.
 
 Plans you already have keep working.
 

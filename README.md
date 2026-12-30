@@ -116,15 +116,11 @@ It talks and writes in your language.
 | **Oven** | `/halfbaked-oven` | Writes the detailed specs, including what can go wrong |
 | **Toothpick** | `/halfbaked-toothpick` | Pokes the plan to find the parts that are still raw |
 
-In the full process, Baker is the only one who talks to you, and calls the others when they help. The review is the one call it always makes.
+In the full process, Baker is the only one who talks to you, and calls the others only when they help.
 
 If your tool can run subagents, each agent works separately, and independent work runs at the same time: research questions, alternatives, and the details of separate features. This is faster but uses more tokens. If your tool cannot run subagents, Baker takes on the other roles itself, except the review.
 
 The review should come from someone who has not seen the conversation. Toothpick runs as a separate agent where possible. Otherwise, Baker gives you a request to paste into a new conversation, and continues from the result. You can also have the review done in the same conversation. It is less independent, so Toothpick has to back every check with a quote from the documents.
-
-## Model and effort
-
-halfbaked tells the AI what a good plan is and leaves much of the method to it, so the model you run it on matters. If the questions or the documents feel shallow, raise your tool's effort or thinking setting first, or use a stronger model, before adding instructions of your own.
 
 ## What you get
 
