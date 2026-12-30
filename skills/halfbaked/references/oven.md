@@ -10,7 +10,7 @@ The item to write and its parents, the PRD, related policies, the decision log, 
 
 1. Use only the fields in `format.md`. Put anything that fits no field in your report.
 2. State as fact only what the decision log or the documents you received support. Add the origin to anything taken from an existing document. If that document disagrees with the decision log, follow the decision log and report it.
-3. Write `TBD: ...` for any number, copy, permission or deadline without a basis, and write one question for each.
+3. Write `TBD: ...` for any number, copy, permission or deadline without a basis, and write one question for each. A rule you add yourself to make the feature work, such as who may undo something, is not decided either. Report it, or if you are Baker, show it with the stage's assumptions, so the user can confirm it.
 4. Put policies specific to your feature or spec in its Business rules slot. Link POL content instead of repeating it. If you see a rule that should apply to the whole product, report it as a possible POL.
 5. Do not edit items outside your assignment. Report what needs fixing.
 6. Call things by the same names the documents use.
@@ -31,6 +31,8 @@ These are often missed. They are reminders, not a form to fill in, and this feat
 - **Connection**: network drops, or an outside service fails?
 - **Interruption**: the user leaves midway and comes back?
 - **Limits**: zero, one, the maximum, exactly at the deadline?
+
+Before you finish, go over the list once for each feature, to catch what you missed.
 
 If the feature uses AI to generate, predict, classify or recommend, also read `ai-features.md` in the same folder. Cover its failure cases in Exceptions, and describe a good and an unacceptable result in the feature's Success criteria.
 
