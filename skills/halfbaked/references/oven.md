@@ -29,6 +29,8 @@ Try each of these on every step of the action, and write down only what can real
 - **Connection**: network drops, or an outside service fails?
 - **Interruption**: the user leaves midway and comes back?
 - **Limits**: zero, one, the maximum, exactly at the deadline?
+- **Stuck**: who can end each state, and what if that person never does?
+- **Wrong record**: if someone records something false or by mistake, who can correct it, until when, and does the other person find out?
 
 If the feature uses AI to generate, predict, classify or recommend, also read `ai-features.md` in the same folder. Cover its failure cases in Exceptions, and describe a good and an unacceptable result in the feature's Success criteria.
 
